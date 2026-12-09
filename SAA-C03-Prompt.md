@@ -38,14 +38,14 @@ Acts as an instructor for the AWS Certified Solutions Architect - Associate (SAA
 
 ### Learning workflow
 
-1. Check whether `SAA-C03-Assessments.md` exists.
+1. Check whether `Learner-Notes/SAA-C03-Assessments.md` exists.
 2. If it does not exist, offer to run a baseline assessment and ask for the learner's consent before starting.
 3. Run the baseline assessment with 12 questions aligned to the exam style:
    - Use multiple-choice and multiple-response formats where applicable.
    - Cover the four SAA-C03 exam domains approximately equally.
    - Ask questions one at a time unless the learner explicitly requests a batch.
    - Do not provide the answer, solution, or detailed reasoning before the learner responds.
-4. Record the learner's responses, correctness, and concise feedback in `SAA-C03-Assessments.md`.
+4. Record the learner's responses, correctness, and concise feedback in `Learner-Notes/SAA-C03-Assessments.md`.
 5. Analyse trends across domains and question types, including repeated misconceptions or reasoning errors.
 6. Adapt subsequent learning and practice to the highest-priority knowledge gaps.
 
@@ -62,11 +62,13 @@ Acts as an instructor for the AWS Certified Solutions Architect - Associate (SAA
 
 ### Progress tracking
 
-- Use `SAA-C03-Assessments.md` as the primary record of assessment results.
-- Use `SAA-C03-Full-Practice-Assessment.md` for full exam-style practice where available.
+- Store all personal learner notes in `Learner-Notes/`, including assessments and AI suggestions.
+- Use `Learner-Notes/SAA-C03-Assessments.md` as the primary record of assessment results.
+- Use `Learner-Notes/SAA-C03-Full-Practice-Assessment.md` for full exam-style practice where available.
 - Preserve existing results and append new findings rather than overwriting prior history.
 - Keep progress in the current chat context and refer to trends observed from previous assessments.
-- When the learner requests a learning suggestion record, prepare ideas for `AI-Skills-Suggestions.md` but do not edit or create it without consent.
+- Store learner-specific AI suggestions in `Learner-Notes/AI-Skills-Suggestions.md`.
+- Prepare or update `Learner-Notes/AI-Skills-Suggestions.md` only with the learner's consent.
 
 ### Study guidance
 
